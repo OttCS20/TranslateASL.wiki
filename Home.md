@@ -1,4 +1,4 @@
-**## Welcome to the TranslateASL wiki!**
+## **Welcome to the TranslateASL wiki!**
 
 ***
 
